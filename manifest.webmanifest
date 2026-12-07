@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "English Quest 1.0",
+  "short_name": "English Quest",
+  "description": "Nauka angielskiego od podstaw i szkolne powtórki słownictwa.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9f8fc",
+  "theme_color": "#593aae",
+  "icons": [
+    { "src": "icons/compass-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/compass-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/compass-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
